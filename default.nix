@@ -23,7 +23,7 @@ let
     libva mesa
     ncurses5 ncurses6 ncurses
     pkgs.curl.out
-    libcef # (https://github.com/ptitSeb/box64/issues/1383)?
+    cef-binary # (https://github.com/ptitSeb/box64/issues/1383)?
 
     libdbusmenu       # For libdbusmenu-glib.so.4 and libdbusmenu-gtk.so.4 # causing Error: detected mismatched Qt dependencies: when compiled for steamLibsI686
     xcbutilxrm       # XCB utilities
@@ -253,7 +253,6 @@ let
     # sbclPackages.cl-cairo2-xlib sbcl error?
     # SDL sdl3 SDL2 sdlpop SDL_ttf SDL_net SDL_gfx (-baseqt conflict error)
     # swiftshader (CPU implementation of vulkan)
-    # libcef (https://github.com/ptitSeb/box64/issues/1383) error: unsupported system i686-linux
   ];
 
   steamLibsX86_64_GL = with pkgs.pkgsCross.gnu64; [
@@ -396,7 +395,6 @@ let
     # sbclPackages.cl-cairo2-xlib sbcl error?
     # SDL sdl3 SDL2 sdlpop SDL_ttf SDL_net SDL_gfx (-baseqt conflict error)
     # swiftshader (CPU implementation of vulkan)
-    # libcef (https://github.com/ptitSeb/box64/issues/1383) error: unsupported system i686-linux
   ];
 
   # Get 32-bit counterparts using armv7l cross-compilation
